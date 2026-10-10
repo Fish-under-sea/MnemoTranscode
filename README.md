@@ -12,6 +12,8 @@
 
 ![Status](https://img.shields.io/badge/status-已停止维护-lightgrey.svg) ![Python](https://img.shields.io/badge/python-3.11+-3776AB.svg) ![React](https://img.shields.io/badge/react-18-61dafb.svg) ![FastAPI](https://img.shields.io/badge/fastapi-0.109+-009688.svg)
 
+**简体中文** · [English](README.en.md)
+
 </div>
 
 ---
