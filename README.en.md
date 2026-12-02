@@ -1,20 +1,17 @@
-> **⏸️ Paused** · Last commit: 2026-05-21 (about 4 months ago)
->
-> A Skill Festival competition entry; feature iteration froze after the event, and the code and docs are kept for demonstration and reference.
-
 <div align="center">
 
 # MTC — Memory To Code
 
-**Transcoding "memory fragments" from a biological hard drive to a digital one**
-
-Digital memory archiving · intelligent organisation · multimodal restoration
-
-![Status](https://img.shields.io/badge/status-no%20longer%20maintained-lightgrey.svg) ![Python](https://img.shields.io/badge/python-3.11+-3776AB.svg) ![React](https://img.shields.io/badge/react-18-61dafb.svg) ![FastAPI](https://img.shields.io/badge/fastapi-0.109+-009688.svg)
-
 [简体中文](README.md) · **English**
 
+![Status](https://img.shields.io/badge/Status-Archived%20%7C%20%E5%B7%B2%E5%BD%92%E6%A1%A3%20%C2%B7%20%E5%AE%9E%E9%AA%8C%E7%8F%AD%E9%A1%B9%E7%9B%AE-6e7681?style=flat-square) ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square) ![React](https://img.shields.io/badge/React-18-61DAFB?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-0.109+-009688?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
+
+**Memory Transcoding Project (MTC): extracting and structuring memory fragments from chat logs — from a biological hard drive to a digital one**
+
 </div>
+
+> [!WARNING]
+> **Maintenance Status: Archived · 25IFIEC Coursework** — Archived coursework / competition project from the Class of 2025 Smart Creator Experimental Class (25IFIEC), kept read-only for reference. For flagship projects, visit [Fish-under-sea](https://github.com/Fish-under-sea).
 
 ---
 

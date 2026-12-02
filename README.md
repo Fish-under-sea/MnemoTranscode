@@ -1,20 +1,17 @@
-> **⏸️ 暂停维护** · 最近提交：2026-05-21（约 4 个月前）
->
-> 技能节参赛作品，赛事结束后冻结功能迭代；代码与文档保留作展示与参考。
-
 <div align="center">
 
 # MTC — Memory To Code
 
-**把「记忆碎片」从生物硬盘转码到数字硬盘**
-
-记忆数字化存档 · 智能整理 · 多模态还原
-
-![Status](https://img.shields.io/badge/status-已停止维护-lightgrey.svg) ![Python](https://img.shields.io/badge/python-3.11+-3776AB.svg) ![React](https://img.shields.io/badge/react-18-61dafb.svg) ![FastAPI](https://img.shields.io/badge/fastapi-0.109+-009688.svg)
-
 **简体中文** · [English](README.en.md)
 
+![Status](https://img.shields.io/badge/Status-Archived%20%7C%20%E5%B7%B2%E5%BD%92%E6%A1%A3%20%C2%B7%20%E5%AE%9E%E9%AA%8C%E7%8F%AD%E9%A1%B9%E7%9B%AE-6e7681?style=flat-square) ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square) ![React](https://img.shields.io/badge/React-18-61DAFB?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-0.109+-009688?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
+
+**记忆转码工程（MTC）：把聊天记录里的记忆碎片提取并结构化，完成从「生物硬盘」到「数字硬盘」的格式转换**
+
 </div>
+
+> [!WARNING]
+> **维护状态：已归档 · 实验班项目（Archived · 25IFIEC）** — 深圳城市职业学院 25 级「智能·创造者创新实验班」课程/参赛留档项目，现已只读归档。核心主力项目请见 [Fish-under-sea 主页](https://github.com/Fish-under-sea)。
 
 ---
 
